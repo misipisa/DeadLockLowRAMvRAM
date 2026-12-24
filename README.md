@@ -31,12 +31,13 @@ Sqooky vram Texture downscaler - (https://github.com/Sqooky/Sqooky-configs-or-Op
 [walker_a09d8.zip](https://gamebanana.com/dl/1926630)
 [clean_door_a0c41.zip](https://gamebanana.com/dl/1926629)
 3.
-[Highfps Souls Outline](https://gamebanana.com/dl/750917) если вы смогли выжать из игры более 60 кадров начинает немного помогать ,до 60 кадров+ ,мод бесполезен
+[Highfps Souls Outline](https://gamebanana.com/dl/1919075) если вы смогли выжать из игры более 60 кадров начинает немного помогать ,до 60 кадров+ ,мод бесполезен
 4.
 [Ultra Competitive Clean Map & FPS Boost](https://gamebanana.com/dl/1856987)
 5.
 [Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431) начинает быть полезен когда ставишь разрешение экрана ниже родного от монитора
 6.
+[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)
 My modification and files
 5.Ui reduce - 
 5.autoexec.cfg - (все описание функций и их изменения от общих содержаться в файле)
