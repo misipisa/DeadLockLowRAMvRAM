@@ -6,7 +6,7 @@
 
 - **Проверено на:** Ryzen 5 3500U, Vega 8, 8 ГБ ОЗУ, NVMe SSD, 576p–720p.
 - **Файлы которые были модифицированы:** [OptimizationLock Maxfps Ver.2.1](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock)
-  от Sqooky. Все мои изменения помечены `[remi]` прямо в файлах, структура
+  от Sqooky. Все мои изменения можно найти через поиск `remi` прямо в файлах, структура
   оригинала сохранена.
 
 > [!WARNING]
