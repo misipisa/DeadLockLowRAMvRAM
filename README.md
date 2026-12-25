@@ -154,10 +154,11 @@ On Windows it can be installed with the command `winget install --id=Stormix.Dea
    enable its file in the mod list.
 > [!WARNING]
 > 5. DON'T FORGET TO ENABLE THE MODIFICATIONS in the manager!!!
+> 6. HIGH RECOMMENDATION START DEADLOCK FROM STEAM OR DESKTOP ICON AND CLOSE DMM ALWAYS 
 
 ## In-game settings
 	//For some settings that I checked, I will indicate the fps loss in % relative to what I measured
-
+	
    - **In game:** 
 1. Screen resolution - set a 1280×720 window and, using the mod, choose exclusive in a borderless window,
    render scale 85–100%; I still recommend 100% — if your native resolution is 1080p,
