@@ -69,7 +69,7 @@ The links are current at the time of writing. All mods are installed into
 	//I provide download links right away; via DeadLockModManager copy the names, at the very bottom you can find links to the authors' pages.
 laund
 1. **[laund texture mod](https://share.yadamiel.com/dl_unreleased_downscale_l9as829a0/clamp_128/pak99_dir.vpk)**
-   — repacks the game's textures from 19 gb to 150 mb, for my opinion clamp_32, clamp_64, clamp_128 give a identical results,
+   — repacks the game's textures from 19 gb to 190 mb, for my opinion clamp_32, clamp_64, clamp_128 give a identical results,
    clamp_256 is already starting use additional 200 ram unlike clamp_128
 3. **[Clutter Be Gone](https://gamebanana.com/mods/722853)** — removes unnecessary particles.
    I recommend three submods with the least impact on gameplay and that don't kill the clarity of the game:
