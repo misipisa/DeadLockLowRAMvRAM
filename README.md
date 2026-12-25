@@ -154,6 +154,7 @@ On Windows it can be installed with the command `winget install --id=Stormix.Dea
    enable its file in the mod list.
 > [!WARNING]
 > 5. DON'T FORGET TO ENABLE THE MODIFICATIONS in the manager!!!
+> [!WARNING]
 > 6. HIGH RECOMMENDATION START DEADLOCK FROM STEAM OR DESKTOP ICON AND CLOSE DMM ALWAYS 
 
 ## In-game settings
