@@ -75,14 +75,16 @@
    - [screenspace_city_73612.zip](https://gamebanana.com/dl/1926623)
    - [walker_a09d8.zip](https://gamebanana.com/dl/1926630)
    - [clean_door_a0c41.zip](https://gamebanana.com/dl/1926629)
-4. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — облегчённые
+3. **[No Snow/No Snow Particles](https://gamebanana.com/dl/1928967)**
+   — Удаляет снег с текущего ивента (ооооочень большой буст фпс сейчас)
+5. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — облегчённые
    контуры душ. Начинает помогать только если вы уже выжали 60+ FPS; ниже
    60 кадров мод бесполезен.
-5. **[Ultra Competitive Clean Map & FPS Boost](https://gamebanana.com/dl/1856987)**
+6. **[Ultra Competitive Clean Map & FPS Boost](https://gamebanana.com/dl/1856987)**
    — чистит карту.
-6. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — окно без
+7. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — окно без
    рамки; полезен, когда ставите разрешение ниже родного разрешения монитора.
-7. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — снижает
+8. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — снижает
    детализацию LOD моделей патронов(ama hidden king ye ye).
 
 ### Мои файлы
@@ -183,5 +185,5 @@
 - **[Sqooky](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock)** —
   за OptimizationLock Maxfps, конфиги и текстурный downscaler, ставший основой
   `gameinfo.gi`.
-- Авторам модов с GameBanana: [Clutter Be Gone](https://gamebanana.com/mods/722853), [Highfps Souls Outline](https://gamebanana.com/mods/750917), [Ultra
+- Авторам модов с GameBanana: [Clutter Be Gone](https://gamebanana.com/mods/722853), [No Snow/No Snow Particles](https://gamebanana.com/mods/754408), [Highfps Souls Outline](https://gamebanana.com/mods/750917), [Ultra
   Competitive Clean Map](https://gamebanana.com/mods/730134), [Borderless Fullscreen](https://gamebanana.com/mods/727733) и [Low LOD FPS Patrons pack](https://gamebanana.com/mods/754647).
