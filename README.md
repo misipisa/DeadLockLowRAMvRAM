@@ -79,16 +79,18 @@ The links are current at the time of writing. All mods are installed into
    - [screenspace_city_73612.zip](https://gamebanana.com/dl/1926623)
    - [walker_a09d8.zip](https://gamebanana.com/dl/1926630)
    - [clean_door_a0c41.zip](https://gamebanana.com/dl/1926629)
-4. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — lightened
+3. **[No Snow/No Snow Particles](https://gamebanana.com/mods/754408)**
+   — delete snow from the current event(very huge fps buff)
+5. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — lightened
    souls outlines. Starts helping only once you've already squeezed out 60+ FPS; below
    60 frames the mod is useless.
-5. **[Ultra Competitive Clean Map & FPS Boost](https://gamebanana.com/dl/1856987)**
+6. **[Ultra Competitive Clean Map & FPS Boost](https://gamebanana.com/dl/1856987)**
    — cleans the map.
-6. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — a borderless
+7. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — a borderless
    window; useful when you set a resolution below the monitor's native resolution.
-7. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — reduces
+8. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — reduces
    the LOD detail of ammo models (ama hidden king ye ye).
-
+   
 ### My files
 
 - **[UI Reduce (low_uiraw_dir.7z)](https://github.com/misipisa/DeadLockIgpuOpt/releases/download/mod_1.0/low_uiraw_dir.7z)**
@@ -186,5 +188,5 @@ My Discord is remisya — if you want to correct me or add something, maybe you'
 - **[Sqooky](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock)** —
   for OptimizationLock Maxfps, the configs and the texture downscaler, which became the basis of
   `gameinfo.gi`.
-- To the authors of the GameBanana mods: [Clutter Be Gone](https://gamebanana.com/mods/722853), [Highfps Souls Outline](https://gamebanana.com/mods/750917), [Ultra
+- To the authors of the GameBanana mods: [Clutter Be Gone](https://gamebanana.com/mods/722853), [No Snow/No Snow Particles](https://gamebanana.com/mods/754408), [Highfps Souls Outline](https://gamebanana.com/mods/750917), [Ultra
   Competitive Clean Map](https://gamebanana.com/mods/730134), [Borderless Fullscreen](https://gamebanana.com/mods/727733) and [Low LOD FPS Patrons pack](https://gamebanana.com/mods/754647).
