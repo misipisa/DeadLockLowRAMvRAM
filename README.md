@@ -79,7 +79,7 @@ The links are current at the time of writing. All mods are installed into
    - [screenspace_city_73612.zip](https://gamebanana.com/dl/1926623)
    - [walker_a09d8.zip](https://gamebanana.com/dl/1926630)
    - [clean_door_a0c41.zip](https://gamebanana.com/dl/1926629)
-3. **[No Snow/No Snow Particles](https://gamebanana.com/mods/754408)**
+3. **[No Snow/No Snow Particles](https://gamebanana.com/dl/1928967)**
    — delete snow from the current event(very huge fps buff)
 5. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — lightened
    souls outlines. Starts helping only once you've already squeezed out 60+ FPS; below
