@@ -68,21 +68,20 @@
    — пересобирает текстуры игры в 25% размера. Главный мод для 1–2 ГБ VRAM:
    меньше загрузок с диска и меньше расход видеопамяти при небольшой потере
    чёткости.
-2. **[Clutter Be Gone](https://gamebanana.com/mods/722853)** — убирает мелкий
-   декор карт. Я рекомендую три подмода с наименьшим влиянием на геймплей:
+2. **[Clutter Be Gone](https://gamebanana.com/mods/722853)** — убирает лишние частицы.
+   Я рекомендую три подмода с наименьшим влиянием на геймплей и что не убивает ясность игры:
    - [screenspace_city_73612.zip](https://gamebanana.com/dl/1926623)
    - [walker_a09d8.zip](https://gamebanana.com/dl/1926630)
    - [clean_door_a0c41.zip](https://gamebanana.com/dl/1926629)
-3. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — облегчённые
+4. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — облегчённые
    контуры душ. Начинает помогать только если вы уже выжали 60+ FPS; ниже
    60 кадров мод бесполезен.
-4. **[Ultra Competitive Clean Map & FPS Boost](https://gamebanana.com/dl/1856987)**
-   — чистит карты и часть визуальных эффектов ради FPS. Может скрывать
-   визуал способностей, поэтому ставьте с оглядкой на это.
-5. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — окно без
+5. **[Ultra Competitive Clean Map & FPS Boost](https://gamebanana.com/dl/1856987)**
+   — чистит карту.
+6. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — окно без
    рамки; полезен, когда ставите разрешение ниже родного разрешения монитора.
-6. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — снижает
-   детализацию LOD моделей и объектов, разгружая GPU и CPU.
+7. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — снижает
+   детализацию LOD моделей патронов(ama hidden king ye ye).
 
 ### Мои файлы
 
