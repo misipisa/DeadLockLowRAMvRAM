@@ -69,26 +69,29 @@ The links are current at the time of writing. All mods are installed into
 ### Base mods
 	//I provide download links right away; via DeadLockModManager copy the names, at the very bottom you can find links to the authors' pages.
 
-1. **laund texture mod (mod now is unreleased, but you can do it in Discord if you’d like)**
-   — repacks the game's textures from 19 gb to 190 mb, for my opinion clamp_32, clamp_64, clamp_128 give a identical results,
+1. **laund texture mod (mod now is unreleased, but you can do it in Sqooky Discord if you’d like)**
+   — repacks the game's textures from 19 gb to 190 mb, for my opinion clamp_32, clamp_64, clamp_128 give a identical results
    clamp_256 is already starting use additional 200 ram unlike clamp_128
-3. **[Clutter Be Gone](https://gamebanana.com/mods/722853)** — removes unnecessary particles.
+   (huge ram reduction, around 600 mb ram and 300 vram in comparison of
+   sqooky vram texture pack)
+   
+2. **[Clutter Be Gone](https://gamebanana.com/mods/722853)** — removes unnecessary particles.
    I recommend three submods with the least impact on gameplay and that don't kill the clarity of the game:
    - [screenspace_city_73612.zip](https://gamebanana.com/dl/1926623)
    - [walker_a09d8.zip](https://gamebanana.com/dl/1926630)
    - [clean_door_a0c41.zip](https://gamebanana.com/dl/1926629)
-4. **[No Snow/No Snow Particles](https://gamebanana.com/dl/1928967)**
+3. **[No Snow/No Snow Particles](https://gamebanana.com/dl/1928967)**
    — delete snow from the current event(very huge fps buff)
-5. **[Ultra Competitive Clean Map](https://gamebanana.com/mods/730134)**
+4. **[Ultra Competitive Clean Map](https://gamebanana.com/mods/730134)**
    — cleans the map.
-6. **[Audio fix](https://github.com/misipisa/DeadLockLowRAMvRAM/raw/refs/heads/main/pak52_dir.vpk)** 
+5. **[Audio fix](https://github.com/misipisa/DeadLockLowRAMvRAM/raw/refs/heads/main/pak52_dir.vpk)** 
    — It changes the underlying calculation for the game's audio refresh rate, resulting in a very good FPS boost.
-8. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — lightened
+6. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — lightened
    souls outlines. Starts helping only once you've already squeezed out 60+ FPS; below
    60 frames the mod is useless.
-9. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — a borderless
+7. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — a borderless
    window; useful when you set a resolution below the monitor's native resolution.
-10. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — reduces
+8. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — reduces
    the LOD detail of ammo models (ama hidden king ye ye).
 
    
