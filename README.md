@@ -68,7 +68,7 @@ The links are current at the time of writing. All mods are installed into
 
 ### Base mods
 	//I provide download links right away; via DeadLockModManager copy the names, at the very bottom you can find links to the authors' pages.
-laund
+
 1. **[laund texture mod](https://share.yadamiel.com/dl_unreleased_downscale_l9as829a0/clamp_128/pak99_dir.vpk)**
    — repacks the game's textures from 19 gb to 190 mb, for my opinion clamp_32, clamp_64, clamp_128 give a identical results,
    clamp_256 is already starting use additional 200 ram unlike clamp_128
@@ -81,13 +81,16 @@ laund
    — delete snow from the current event(very huge fps buff)
 5. **[Ultra Competitive Clean Map](https://gamebanana.com/mods/730134)**
    — cleans the map.
-7. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — lightened
+6. **[Audio fix](https://github.com/misipisa/DeadLockLowRAMvRAM/raw/refs/heads/main/pak52_dir.vpk)** 
+   — It changes the underlying calculation for the game's audio refresh rate, resulting in a very good FPS boost.
+8. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — lightened
    souls outlines. Starts helping only once you've already squeezed out 60+ FPS; below
    60 frames the mod is useless.
-8. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — a borderless
+9. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — a borderless
    window; useful when you set a resolution below the monitor's native resolution.
-9. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — reduces
+10. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — reduces
    the LOD detail of ammo models (ama hidden king ye ye).
+
    
 ### My files
 - **[`autoexec.cfg`](autoexec.cfg)** — all parameters and their differences from the common
