@@ -35,7 +35,7 @@
 |---|---|---|
 | [`autoexec.cfg`](autoexec.cfg) | `game\citadel\cfg\autoexec.cfg` | 94 cvar в 9 секциях: память, текстуры, свет, частицы, UI, звук. |
 | [`gameinfo.gi`](gameinfo.gi) | `game\citadel\gameinfo.gi` | Конфиг Sqooky Maxfps с моими правками; уже включает путь к `addons`. |
-| [UI Reduce](https://github.com/misipisa/DeadLockIgpuOpt/releases/download/mod_1.0/low_uiraw_dir.7z) | VPK в `game\citadel\addons\` | Сжатые UI-текстуры: меньше места на диске и быстрее загрузка меню. |
+| [UI Reduce](https://github.com/misipisa/DeadLockIgpuOpt/releases/download/mod_1.0/low_uiraw_dir.7z) | VPK в `game\citadel\addons\` | Сжатые UI-текстуры: меньше места на диске и быстрее загрузка меню. Больше информации можно найти в релизах |
 
 ## Параметры запуска
 
