@@ -63,6 +63,7 @@
 `game\citadel\addons\` — вручную или через Deadlock Mod Manager.
 
 ### Базовые моды
+	//предоставляю сразу ссылки на скачивание, через DeadLockModManager скопируйте названия, в самом низу можно найти ссылки на страницы авторов.
 
 1. **[Sqooky VRAM Texture Downscaler 1.2](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock/releases/download/mod_1.2/Texture.downscaler_v1_2.7z)**
    — пересобирает текстуры игры в 25% размера. Главный мод для 1–2 ГБ VRAM:
@@ -98,13 +99,12 @@
 
 - **Файл подкачки:** вручную поставьте **25–30 ГБ** на SSD (или оставьте
   системный с запасом не меньше 24 ГБ). При 8 ГБ ОЗУ отключать его нельзя.
-- **Чистая Windows:** готовых сборок и гайдов в интернете достаточно, но
-  применяйте изменения по одному и делайте точку восстановления. Из
-  универсальных инструментов можно глянуть
+- **Чистая Windows:** готовых сборок и гайдов в интернете достаточно. Из
+  интересных инструментов
   [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil).
 - **Defender (по крайней рекомендации):** добавьте папку Deadlock и
   `%LOCALAPPDATA%\Deadlock` в исключения — будет меньше микрофризов при
-  подгрузке текстур или полностью удалите/отключите его.
+  подгрузке текстур или полностью удалите/отключите его через программу выше.
 
 ## Ручная установка
 
@@ -177,7 +177,5 @@
 - **[Sqooky](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock)** —
   за OptimizationLock Maxfps, конфиги и текстурный downscaler, ставший основой
   `gameinfo.gi`.
-- Авторам модов с GameBanana: Clutter Be Gone, Highfps Souls Outline, Ultra
-  Competitive Clean Map, Borderless Fullscreen и Low LOD FPS pack.
-- **[ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil)** — за
-  инструмент чистой настройки Windows.
+- Авторам модов с GameBanana: [Clutter Be Gone](https://gamebanana.com/mods/722853), [Highfps Souls Outline](https://gamebanana.com/mods/750917), [Ultra
+  Competitive Clean Map](https://gamebanana.com/mods/730134), [Borderless Fullscreen](https://gamebanana.com/mods/727733) и [Low LOD FPS Patrons pack](https://gamebanana.com/mods/754647).
