@@ -47,7 +47,7 @@ Paste the whole line into **Steam → Deadlock → Properties → General → La
 Options**:
 
 ```text
--dx11 -forcenovsync -dev -nojoy -high +exec autoexec.cfg -particles 1 -softparticlesdefaultoff -particle_disable_diffuse
+-dx11 -nojoy -high +exec autoexec.cfg -particles 1 -softparticlesdefaultoff -particle_disable_diffuse
 ```
 
 | Option | What it does |
