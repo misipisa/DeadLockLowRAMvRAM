@@ -83,7 +83,9 @@ The links are current at the time of writing. All mods are installed into
 > **In release you can find 2 files remiscale_dir.7z and remiscale512_dir.7z,
 > you can try them out to see which one you prefer in performance,
 > remiscale_dir.7z wins like a ~200MB ram and little bit vram,
-> but i add remiscale512_dir.7z if the low-quality textures are just too awful.**
+> but i add remiscale512_dir.7z if the low-quality textures are just too awful.
+> Also, if you want better character models -
+> Try to change r_texture_stream_mip_bias to "2" from "3" in `gameinfo.gi`.**
    ```text
     First and foremost, it is heavily inspired by a modification by sqooky;
     at the same time, it was developed alongside a mod by laund,
