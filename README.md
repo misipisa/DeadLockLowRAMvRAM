@@ -77,8 +77,10 @@ The links are current at the time of writing. All mods are installed into
 1. **[My texture mod](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/download/mod_1.0/remiscale_dir.7z)**
    — repacks the game's textures; most impact only from repacking UI files. 
 > [!WARNING]
-> **In release you can find 2 files remiscale_dir.7z and remiscale512_dir.7z, you can try both by your performance,
-> but i add remiscale512_dir.7z if the low-quality textures are just too awful**
+> **In release you can find 2 files remiscale_dir.7z and remiscale512_dir.7z,
+> you can try them out to see which one you prefer in performance,
+> remiscale_dir.7z wins like a ~200MB ram and little bit vram,
+> but i add remiscale512_dir.7z if the low-quality textures are just too awful.**
    ```text
     First and foremost, it is heavily inspired by a modification by sqooky;
     at the same time, it was developed alongside a mod by laund,
