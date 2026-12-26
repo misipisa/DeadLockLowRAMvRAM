@@ -45,7 +45,7 @@ Ryzen 5 5600H, GTX 1650, 16 GB RAM, NVMe SSD, 1440p.
 |---|---|---|
 | [`autoexec.cfg`](autoexec.cfg) | `game\citadel\cfg\autoexec.cfg` | 94 cvars in 9 sections: memory, textures, lighting, particles, UI, sound. |
 | [`gameinfo.gi`](gameinfo.gi) | `game\citadel\gameinfo.gi` | Sqooky Maxfps config with my edits; already includes the path to `addons`. |
-| [`My texture mod`](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0) | VPK в `game\citadel\addons\` | Compressed UI textures: less disk space and faster menu loading. More information can be found in the release notes. |
+| [`My texture mod`](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0) | VPK в `game\citadel\addons\` | Compressed UI and textures: less disk space and faster menu loading. More information can be found in the release notes. |
 
 ## Launch options
 
@@ -74,8 +74,11 @@ The links are current at the time of writing. All mods are installed into
 ### Base mods
 	//I provide download links right away; via DeadLockModManager copy the names, at the very bottom you can find links to the authors' pages.
 
-1. **[My texture mod](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/download/mod_1.0/remicustom_dir.7z)**
-   — repacks the game's textures; most impact only from repacking UI files.
+1. **[My texture mod](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/download/mod_1.0/remiscale_dir.7z)**
+   — repacks the game's textures; most impact only from repacking UI files. 
+> [!WARNING]
+> **In release you can find 2 files remiscale_dir.7z and remiscale512_dir.7z, you can try both by your performance,
+> but i add remiscale512_dir.7z if the low-quality textures are just too awful**
    ```text
     First and foremost, it is heavily inspired by a modification by sqooky;
     at the same time, it was developed alongside a mod by laund,
