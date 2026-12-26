@@ -174,16 +174,19 @@ On Windows it can be installed with the command `winget install --id=Stormix.Dea
 	//For some settings that I checked, I will indicate the fps loss in % relative to what I measured
 	
    - **In game:** 
-1. Screen resolution - set a 1280×720 window and, using the mod, choose exclusive in a borderless window,
+1. Screen resolution - if you have the same setup of ryzen 3500u, set a 1280×720 window and,
+   using the mod, choose exclusive in a borderless window,
    render scale 85–100%; I still recommend 100% — if your native resolution is 1080p,
    there will be a 1.5x reduction in pixels, which looks much sharper.
-2. Turn anti-aliasing off right away, both fsr (15 - 20%) and fxaa (10 - 15%); the game doesn't have the best implementation of both anti-aliasing types,
+   check or google the integer-based scaling options for your monitor—or similar settings,
+   such as scaling factors of 1.2, 1.333, 1.5, or 1.7.
+3. Turn anti-aliasing off right away, both fsr (15 - 20%) and fxaa (10 - 15%); the game doesn't have the best implementation of both anti-aliasing types,
    VERY DEBATABLE, I DON'T RECOMMEND IT!!! ACHTUNG!!!
    if it still hurts the eye and you have a weak nvidia graphics card or an amd integrated GPU,
    I recommend unlocking their native solutions via the nvidia control panel or adrenalin,
    you can ask an AI (nvidia fxaa (3 - 5%), morphological AA amd (2 - 15%)), (if you don't have adrenalin,
    since I know it isn't installed because of the abundance of bugs, then there are no options on amd; intel integrated graphics are outside my knowledge).
-3. All settings should already be cranked down to 0 because of `gameinfo.gi`,
+4. All settings should already be cranked down to 0 because of `gameinfo.gi`,
    but if not, manually set all settings to minimum and copy the config into the game again.
 
 ## Additional links
