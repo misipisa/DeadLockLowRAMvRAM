@@ -191,7 +191,7 @@ On Windows it can be installed with the command `winget install --id=Stormix.Dea
 
 ## Additional links
 
-My Discord is remisya — if you want to correct me or add something, maybe you've found a solution to something better than I did; I'd be glad to hear how to further optimize this junk.
+My Discord is `remisya` — if you want to correct me or add something, maybe you've found a solution to something better than I did; I'd be glad to hear how to further optimize this junk.
 
 ## Credits
 
