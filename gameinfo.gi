@@ -933,7 +933,7 @@ GameInfo
         panorama_allow_transitions                    "false" // default: "1"     | Turns off UI anim (shop,etc)
         panorama_disable_blur                         "true"  // default: "false" | Disables UI blur effects in the UI.
         panorama_panel_occlusion                      "true"  // default: "true"  | According to John Valve this is an optimization feature that stops rendering of panels underneath the top level.
-        r_dashboard_render_quality                    "1"     // default: "1"     | Sets dashboard/UI render quality (lower = cheaper UI rendering).  // [remi] NOTE: duplicate of the earlier remi addition "0"; original line left untouched
+        r_dashboard_render_quality                    "0"     // default: "1"     | Sets dashboard/UI render quality (lower = cheaper UI rendering).  // [remi] NOTE: duplicate of the earlier remi addition "0"; original line left untouched
 
         // ================ Shadows ================
         lb_barnlight_shadowmap_scale             "0"    // default: "1"     | Scale for computed barnlight shadowmap size (lower = cheaper).
