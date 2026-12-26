@@ -68,12 +68,12 @@ The links are current at the time of writing. All mods are installed into
 ### Base mods
 	//I provide download links right away; via DeadLockModManager copy the names, at the very bottom you can find links to the authors' pages.
 
-1. **laund texture mod (mod now is unreleased, but you can do it in Sqooky Discord if you’d like)**
-   — repacks the game's textures from 19 gb to 190 mb, for my opinion clamp_32, clamp_64, clamp_128 give a identical results
-   clamp_256 is already starting use additional 200 ram unlike clamp_128
-   (huge ram reduction, around 600 mb ram and 300 vram in comparison of
-   sqooky vram texture pack)
-   
+1. **my texture mod**
+   — repacks the game's textures ,most impact only by repacking UI files. 
+	//First and foremost, it is heavily inspired by a modification by sqooky;
+	//at the same time, it was developed alongside a mod by laund,
+	//which went much further in terms of texture compression,
+	//after discussions with him, I modified my mod.
 2. **[Clutter Be Gone](https://gamebanana.com/mods/722853)** — removes unnecessary particles.
    I recommend three submods with the least impact on gameplay and that don't kill the clarity of the game:
    - [screenspace_city_73612.zip](https://gamebanana.com/dl/1926623)
