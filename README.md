@@ -68,7 +68,7 @@ The links are current at the time of writing. All mods are installed into
 ### Base mods
 	//I provide download links right away; via DeadLockModManager copy the names, at the very bottom you can find links to the authors' pages.
 
-1. **my texture mod**
+1. **[my texture mod](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/download/mod_1.0/remicustom_dir.7z)**
    — repacks the game's textures ,most impact only by repacking UI files. 
 	//First and foremost, it is heavily inspired by a modification by sqooky;
 	//at the same time, it was developed alongside a mod by laund,
