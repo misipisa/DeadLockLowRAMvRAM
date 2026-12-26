@@ -90,7 +90,7 @@ The links are current at the time of writing. All mods are installed into
    - [clean_door_a0c41.zip](https://gamebanana.com/dl/1926629)
 3. **[No Snow/No Snow Particles](https://gamebanana.com/dl/1928967)**
    — delete snow from the current event(very huge fps buff)
-4. **[Ultra Competitive Clean Map](https://gamebanana.com/mods/730134)**
+4. **[Ultra Competitive Clean Map](https://gamebanana.com/dl/1856987)**
    — cleans the map.
 5. **[Audio fix](https://github.com/misipisa/DeadLockLowRAMvRAM/raw/refs/heads/main/pak52_dir.vpk)** 
    — It changes the underlying calculation for the game's audio refresh rate, resulting in a very good FPS boost.
