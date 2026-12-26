@@ -18,11 +18,6 @@ Ryzen 5 5600H, GTX 1650, 16 GB RAM, NVMe SSD, 1440p.
   the files; the original structure is preserved.
 - **Files that went further than I did:** [VTexDown(clamp64)](https://gamebanana.com/mods/763586) by laund.
 
-> [!WARNING]
-> **Never add `-preload`.** On 8 GB RAM it eats up the remaining memory
-> and only kills performance; it can only be useful with a large
-> amount of RAM/VRAM (it may remove some stutters).
-
 - **Do not use memory cleaners and other "super fps booster apps"** like Mem Reduct. They don't clean
   memory, but throw data the game needs out of fast RAM into the page file —
   hence stutters and drops(recommended for all PC setups).
@@ -48,6 +43,11 @@ Ryzen 5 5600H, GTX 1650, 16 GB RAM, NVMe SSD, 1440p.
 | [`My texture mod`](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0) | VPK в `game\citadel\addons\` | Compressed UI and textures: less disk space and faster menu loading. More information can be found in the release notes. |
 
 ## Launch options
+
+> [!WARNING]
+> **Never add `-preload`.** On 8 GB RAM it eats up the remaining memory
+> and only kills performance; it can only be useful with a large
+> amount of RAM/VRAM (it may remove some stutters).
 
 Paste the whole line into **Steam → Deadlock → Properties → General → Launch
 Options**:
