@@ -45,6 +45,7 @@ Ryzen 5 5600H, GTX 1650, 16 GB RAM, NVMe SSD, 1440p.
 |---|---|---|
 | [`autoexec.cfg`](autoexec.cfg) | `game\citadel\cfg\autoexec.cfg` | 94 cvars in 9 sections: memory, textures, lighting, particles, UI, sound. |
 | [`gameinfo.gi`](gameinfo.gi) | `game\citadel\gameinfo.gi` | Sqooky Maxfps config with my edits; already includes the path to `addons`. |
+| [UI Reduce](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0) | VPK в `game\citadel\addons\` | Compressed UI textures: less disk space and faster menu loading. More information can be found in the release notes. |
 
 ## Launch options
 
