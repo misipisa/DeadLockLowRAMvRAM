@@ -9,7 +9,10 @@ video memory. The reference point is systems around **8 GB RAM + 1–2 GB VRAM**
 below this threshold there is nowhere left to shrink the
 configuration.
 
-**Read this in other languages:** [English](README.md) · [Русский](README_russian.md) · [Українська](README_ukrainian.md)
+**Read this in other languages:** 
+· [**English**](README.md)
+· [**Українська**](README_ukrainian.md)
+· [**Русский**](README_russian.md) 
 
 - **Tested on:** 
   Ryzen 5 3500U, Vega 8, 8 GB RAM, NVMe SSD, 612p–720p.
