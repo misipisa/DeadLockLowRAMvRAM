@@ -802,7 +802,14 @@ GameInfo
         r_draw3dskybox                         "0"      // [remi added] EXPERIMENT: skip distant 3D skybox (original commented, default "1")
         panorama_temp_comp_layer_min_dimension "256"    // [remi added] EXPERIMENT: fewer large panorama composite layers cached (original commented "128", default "512")
         r_dashboard_render_quality             "0"      // [remi added] cheaper shop/dashboard UI (original later sets "1" uncommented — duplicate key; last definition likely wins, so "0" may be inert until that line is commented out)
-
+		r_texture_eager_eviction "1"                //[remi new] more aggressively evict unused textures
+		mat_vsync "0"                       // off (also in video.txt) 
+		
+	
+		
+		
+		
+		
         // The github is here https://github.com/Sqooky/OptimizationLock  \\
         // In-Depth Tutorial: https://www.youtube.com/watch?v=zC3wBYY98vU \\
         // The gamebanana:https://gamebanana.com/mods/656341 (it's usually behind, please check the github) \\
@@ -818,15 +825,15 @@ GameInfo
         citadel_in_world_item_panel_dpi               "0"       // default: "2"     | This controls the quality of the text above soul pickups, so boxes, golden statues, and soul orbs. Higher values mean better quality, lower means worse.
         citadel_per_weapon_per_surface_impact_effects "false"   // default: "true"  | Reduces the visuals for bullet tracers. This will disable the radius of yamato right click.
         citadel_player_model_force_highest_lod        "false"   // default: "true"  | Courtesy of dohn valve too, allows the player model to render lowest LoD from your sc_screensize_lod_scale_override setting if you so choose
-        citadel_portrait_world_renderer_off           "true"   // default: "false" | Disables character models in shop and endgame screen
+        citadel_portrait_world_renderer_off           "1"   // default: "false" | Disables character models in shop and endgame screen
         citadel_trooper_glow_disabled                 "1"       // default: "0"     | 1 = Disable friendly/enemy minion glow.
         cl_phys_enabled                               "false"   // default: "true"  | Disables all physics. This means ragdolls just maintain the last pose and boxes don't fall over
         lb_enable_dynamic_lights                      "false"   // default: "1"     | SET THIS TO TRUE TO MAKE HERO PORTRAITS HAVE COLOR IN THE SHOP AND ENDGAME *Disables dynamic lights eg. walker, shop, tp, character abilities etc. (hero silhouettes go dark in menus as a side effect)
-        r_citadel_enable_pano_world_blur              "true"    // default: "true"  | This command disables the blur in the shop and improves the performance of the shop DRAMATICALLY however it can cause visual issues with the pause menu on nvidia systems running vulkan. Please experiment.
-        r_particle_explicit_fetch                     "false"   // default: "false" | I believe this improves performance but will make soul orbs a bit difficult to see
+        //r_citadel_enable_pano_world_blur              "true"    // default: "true"  | This command disables the blur in the shop and improves the performance of the shop DRAMATICALLY however it can cause visual issues with the pause menu on nvidia systems running vulkan. Please experiment.
+        //r_particle_explicit_fetch                     "false"   // default: "false" | I believe this improves performance but will make soul orbs a bit difficult to see
         r_particle_max_size_cull                      "900"     // default: "1200"  | Particle systems larger than this in every dimension skip culling to save CPU.  They will be drawn anyway. // So particle culling is handled by the CPU in deadlock, if you have GPU overhead to spare, consider lowering this value.
-        r_size_cull_threshold                         "1.4"     // default: "0.8"   | This will control the distance trooper healthbars and boxes stop rendering *Culls small objects sooner based on screen size threshold (higher = more culling).
-        sc_screen_size_lod_scale_override             "0.00001" // default: "-1"    | Controls LOD scale. Lower values will make sinners and playermodels look worse "my sinner's lights are little triangles"
+        r_size_cull_threshold                         "1.0"     // default: "0.8"   | [remi from 1.4 to 1.0]This will control the distance trooper healthbars and boxes stop rendering *Culls small objects sooner based on screen size threshold (higher = more culling).
+        sc_screen_size_lod_scale_override             "0.6" // default: "-1"    | [remi]Controls LOD scale. Lower values will make sinners and playermodels look worse "my sinner's lights are little triangles"
         steam_inputhandler_enabled                    "true"    // default: "true"  | This disables controller support when set to false. Setting to false should improve performance if you're not on a steam deck, but some people are, and I don't want an influx of "why no work with controller"
         citadel_use_pvs_for_players                     "true"  // default: "false"  | This is a weird command, it will cause players to be culled at certain distances, which can be undesirable if trying to hyperline or snipe on vindicta. For that reason it has been disabled, although if you don't need to shoot people from stupidly far away you should leave this one disabled.
 
@@ -867,10 +874,10 @@ GameInfo
         minimap_trooper_update_rate_hz                  "2"         // default: "5"        | How many times a second the icons for troopers are updated on the minimap
         panorama_comp_layer_lru_lifetime                "1"         // default: "1"        | This should keep panorama caches loaded for longer so the game can use them more frequently. | [remi] changed from original: "4" (keep HUD caches longer) -> "1" (default): caches expire sooner, lower memory
         v8_maximum_heap_size_mb                         "512"      //                     | This should double the amount of cache used by the ingame hud, so less stutter! Yay! | [remi] changed from original: "1024" (doubled UI heap) -> "512" (engine default): halves UI heap, saves RAM on 8 GB
-        citadel_unit_status_hide_names                  "true"      // default: "false"    | This should hide playernames from health bars.
+        citadel_unit_status_hide_names                  "1"      // default: "false"    | This should hide playernames from health bars.
 
         // --- 4. Lighting & Shadows ---
-        lb_enable_stationary_lights "false" // default: "1" | *Disables stationary lights (map looks flatter but more performant).
+        lb_enable_stationary_lights "0" // default: "1" | *Disables stationary lights (map looks flatter but more performant).
 
 
         // --- 5. FPS Caps & Minimized Throttling ---
@@ -900,10 +907,10 @@ GameInfo
         nav_edit_use_camera                     "0"
 
         // --- 8. Texture Quality ---
-        r_texture_budget_threshold     "0.7" // default: "0.8" | Reduce texture memory pool size when this percentage of the budget is full.
+        r_texture_budget_threshold     "0.5" // default: "0.8" | [remi]the pool shrinks sooner (0.7 = sqooky default; can be set back to 0.7)
         r_texture_budget_update_period "0.5" // default: "0.1" | Time (in seconds) between updating texture memory budget.
-        r_texture_stream_mip_bias      "3"   // default: "1"   | Worth adjusting, practically how good your textures will look. If sinners lights are not closing properly lower the value
-        r_texturefilteringquality      "0"   //                | Texture filtering, has very low fps impact. 0: Bilinear, 1: Trilinear, 2: Aniso 2x, 3: Aniso 4x, 4: Aniso 8x, 5: Aniso 16x
+        r_texture_stream_mip_bias      "2"   // default: "1"   | [remi]Worth adjusting, practically how good your textures will look. If sinners lights are not closing properly lower the value
+      
 
         // ================ IMPORTANT ================
         thread_pool_option "4" // default: "-1" | If I understand correctly, this should be how threads are handled relative to the game, but there isn't a clear indication of what changing it even does. For now I have it at -1 which is the default, but your mileage may vary.
@@ -920,9 +927,9 @@ GameInfo
 
 
         // ================= UI ================
-        //panorama_disable_box_shadow                 "true"  // default: "false" | Disables UI box shadows in the UI (less GPU/UI cost). This will make the hitmarker yellow instead of yellow with a red outline
+        panorama_disable_box_shadow                 "true"  // default: "false" | Disables UI box shadows in the UI (less GPU/UI cost). This will make the hitmarker yellow instead of yellow with a red outline
         citadel_unit_status_healthbar_highlight_speed "999"   // default: "2"     | Removes interpolation of the health bar when healing and taking damage. This will give a marginally more accurate display of your health the higher you set it.
-        closecaption                                  "false" // default: "false" | I assume this does what it says on the tin
+        closecaption                                  "0" // default: "false" | I assume this does what it says on the tin
         panorama_allow_transitions                    "false" // default: "1"     | Turns off UI anim (shop,etc)
         panorama_disable_blur                         "true"  // default: "false" | Disables UI blur effects in the UI.
         panorama_panel_occlusion                      "true"  // default: "true"  | According to John Valve this is an optimization feature that stops rendering of panels underneath the top level.
@@ -939,7 +946,7 @@ GameInfo
         lb_enable_shadow_casting                 "0"    // default: "1"     | Disables baked shadows I believe
         lb_ssss_samples                          "0"    // default: "11"    | Subsurface sample count
         lb_sun_csm_size_cull_threshold_texels    "60"   // default: "10"    | Culls tiny CSM contributions below a texel threshold (performance).
-        r_citadel_shadow_caching                 "true" // default: "true"  | We disable all shadows so this shouldn't be needed
+        r_citadel_shadow_caching                 "1" // default: "true"  | We disable all shadows so this shouldn't be needed
         r_citadel_shadow_quality                 "0"    // default: "2"     | Deadlock/Citadel shadow quality level (0 = lowest).
         r_size_cull_threshold_shadow             "2.4"  // default: "0.2"   | Threshold of shadow map size percentage below which objects get culled (higher = cull more to save shadow cost).
         sparseshadowtree_disable_for_viewmodel   "1"    // default: "1"     | Disable SST generation and runtime for viewmodel (use original CSM rendering).
@@ -947,8 +954,10 @@ GameInfo
 
         // ================ Lighting ================
         cl_retire_low_priority_lights               "1"    // default: "0"     | Replaces/drops low-priority dynamic lights when higher-priority lights are present (helps cap dlight clutter/cost).
-        mat_async_shader_load                       "1"    // default: "0"     | I have no reason to believe the name doesn't match the function
-        mat_max_lighting_complexity                 "0"    // default: "8"     | Doesn't seem to do anything but throwing it in for posterity.
+        //mat_async_shader_load                       "1"    // default: "0"     | I have no reason to believe the name doesn't match the function
+        
+		
+		mat_max_lighting_complexity                 "0"    // default: "8"     | Doesn't seem to do anything but throwing it in for posterity.
         r_citadel_ssao_quality                      "0"    // default: "3"     | SSAO quality level (0 = lowest/off-ish).
         r_citadel_ssao_thin_occluder_compensation   "0"    // default: "0.5"   | Disables special handling for thin occluders in SSAO (cheaper).
         r_citadel_sun_shadow_slope_scale_depth_bias "0"    // default: "3.54"  | \\
@@ -966,13 +975,15 @@ GameInfo
         cl_ragdoll_limit    "0" // default: "-1" | Limit of how many ragdolls can be rendered at once.
 
         // ================ Models ================
-        cl_fasttempentcollision         "1000" // default: "5"  | Limits/controls fast collision processing for temporary entities (impacts/tracers/etc.); higher usually = more work.
+        //cl_fasttempentcollision         "1000" // default: "5"  | Limits/controls fast collision processing for temporary entities (impacts/tracers/etc.); higher usually = more work.
         cloth_sim_on_tick               "0"    // default: "1"  | Update the cloth simulation every tick
         enable_boneflex                 "0"    // default: "1"  | Disables bone flexes (procedural facial/mesh flex drivers).
         ik_fabrik_align_chain           "1"    // default: "1"  | Disables FABRIK chain alignment in IK (cheaper).
         ik_final_fixup_enable           "0"    // default: "1"  | Disables final IK fixup pass (cheaper animations, potentially less accurate).
         props_break_max_pieces_perframe "0"    // default: "16" | Makes boxes and troopers break into a single piece Say thank you to jasper that this can be set to 0 now <3
-
+		g_ragdoll_maxcount "1" //[remi new]
+		g_ragdoll_important_maxcount "1" //[remi new]
+		g_ragdoll_fadespeed "999" //[remi new]
         // ================ Visual Clarity ================
         cl_show_splashes                     "0"     // default: "1"    | Disables splash effects (water/impact splashes).
         mat_colorcorrection                  "1"     // default: "1"    | Disables/ Enables color correction (game looks less vibrant when off).
@@ -980,7 +991,7 @@ GameInfo
         r_depth_of_field                     "0"     // default: "1"    | Disables depth of field.
         r_effects_bloom                      "0"     // default: "1"    | Disables effects bloom.
         r_post_bloom                         "0"     // default: "1"    | Disables post-process bloom.
-        sc_clutter_enable                    "false" // default: "true" | Disables clutter props, improves visibility & FPS.
+        sc_clutter_enable                    "0" // default: "true" | Disables clutter props, improves visibility & FPS.
         violence_ablood                      "0"     // default: "1"    | Disables alien/other blood effects.
         violence_agibs                       "0"     // default: "1"    | Disables alien/other gibs.
         violence_hblood                      "0"     // default: "1"    | Disables human blood effects.
@@ -1007,13 +1018,13 @@ GameInfo
         // ================ Particles ================
         // r_particle_mixed_resolution_viewstart "16"      // default: "500"   | I don't know if this does anything but I didn't notice anything terrible out the gate and lowering particle resolution can't hurt
         //r_particle_timescale                   "1"       // default: "1"     | Speeds up particle simulation, thus making them end sooner, however this causes visual desyncs, most notably with big effects that last a while such as infernus ult. Please tweak this to what you are comfortable with.
-        cl_aggregate_particles                   "true"    // default: "false" | Doesn't seem to cause any issues but a benchmark proper should be conducted
+        cl_aggregate_particles                   "1"    // default: "false" | Doesn't seem to cause any issues but a benchmark proper should be conducted
         cl_particle_batch_mode                   "1"       // default: "1"     | Has a range of 1 or 2, 2 will make celeste's auto rebound look weird and 0 will make them not batch
         cl_particle_fallback_base                "5"       // default: "0"     | Base for falling back to cheaper effects under load.
         cl_particle_fallback_multiplier          "10"      // default: "0"     | Multiplier for falling back to cheaper effects under load.
-        cl_particle_sim_fallback_base_multiplier "100"     // default: "5"     | How aggressive the switch to fallbacks will be depending on how far over the cl_particle_sim_fallback_threshold_ms the sim time is.  Higher numbers are more aggressive.
-        cl_particle_sim_fallback_threshold_ms    "1"       // default: "6"     | Amount of simulation time that can elapse before new systems start falling back to cheaper versions
-        r_citadel_disable_particle_lights        "true"    // default: "false" | Disables all lighting effects from particles. Thank you Dohn VALVe for pushing and telling me about this command, I love you
+        cl_particle_sim_fallback_base_multiplier "20"     // default: "5"     | [remi]How aggressive the switch to fallbacks will be depending on how far over the cl_particle_sim_fallback_threshold_ms the sim time is.  Higher numbers are more aggressive.
+        cl_particle_sim_fallback_threshold_ms    "2"       // default: "6"     | [remi]Amount of simulation time that can elapse before new systems start falling back to cheaper versions
+        r_citadel_disable_particle_lights        "1"    // default: "false" | Disables all lighting effects from particles. Thank you Dohn VALVe for pushing and telling me about this command, I love you
         r_citadel_screenspace_particles_full_res "true"    // default: "true"  | Render screen space particles at full resolution. This could introduce readability issues but should be fine.
         r_draw_particle_children_with_parents    "1"       // default: "-1"    | I believe this handles the drawing of little visual flourish particles.
         r_limit_particle_job_duration            "true"    // default: "false" | Seems to help with particle clutter, although I am not sure.
@@ -1034,7 +1045,7 @@ GameInfo
         //sc_instanced_mesh_lod_bias            "0.001" // default: "1.25"  | Bias for LOD selection of instanced mesh
         //sc_instanced_mesh_lod_bias_shadow     "0.001" // default: "1.75"  | Bias for LOD selection of instanced meshes in shadowmaps
         sc_aggregate_bvh_threshold              "256"   // default: "128"   | Not fully sure what these do. Don't change them.
-        sc_allow_dithered_lod                   "false" // default: "true"  | Pretty sure this just turns dithering off for when switching between lods. Isn't a big deal
+        sc_allow_dithered_lod                   "0" // default: "true"  | Pretty sure this just turns dithering off for when switching between lods. Isn't a big deal
         sc_instanced_mesh_motion_vectors        "0"     // default: "1"     | Set 1 if you use motion blur
         sc_instanced_mesh_size_cull_bias_shadow "10"    // default: "2"     | Bias for size culling instanced meshes in shadowmaps
         sc_layer_batch_threshold                "256"   //                  | Not fully sure what these do. Don't change them.                 [default: "128"]
@@ -1063,7 +1074,7 @@ GameInfo
 
         // ================ Misc ================
         // Most of the commands here I am unsure of the effects/efficacy of. They are included for posterity.
-        //r_low_latency                                   "0"     // default: "1"     | This acts as the convar which enables low latency, hardware dependent
+        r_low_latency                                   "0"     // default: "1"     | This acts as the convar which enables low latency, hardware dependent
         //sc_force_materials_batchable                    "true"  // default: "false" | I would imagine this functions as the variable is named.
         cc_captiontrace                                   "0"     // default: "1"     | Show missing closecaptions (0 = no, 1 = devconsole, 2 = show in hud)
         citadel_bullet_shot_offset_fade_time              "0"
@@ -1085,8 +1096,8 @@ GameInfo
         r_citadel_depth_prepass_dynamic_objects           "false" // default: "true"  | Should be not prepassing entities that move
         r_citadel_glow_health_bar_debug                   "false" // default: "true"  | This seems to be a command controlling the rendering of a debug tool. Seeing as its inclusion doesn't benefit us I have disabled it
         r_citadel_gpu_preview_denoise_passes              "0"     // default: "3"
-        r_drawropes                                       "false" // default: "true"
-        r_drawtracers_firstperson                         "false" // default: "true"
+        r_drawropes                                       "0" // default: "true"
+        r_drawtracers_firstperson                         "0" // default: "true"
         r_drawviewmodel                                   "false" // default: "true"
         r_enable_rigid_animation                          "false" // default: "true"
         r_hair_ao                                         "0"     // default: "1"     | Disables hair ambient occlusion/shading pass.
@@ -1095,7 +1106,7 @@ GameInfo
         r_particle_model_new8                             "false" // default: "true"  | Jasper stated that these variables aren't used by deadlock so I'm disabling them to be safe :steam_happy:
         r_particle_newinput                               "true"  //
         r_pixelvisibility_partial                         "false" // default: "true"  | As far as I am aware this disables the pixel visibility system which should reduce visual fidelity but saves you from drawing a ray (I THINK)
-        r_render_hair                                     "false" // default: "true"
+        r_render_hair                                     "0" // default: "true"
         r_renderdoc_auto_shader_pdbs                      "false" // default: "true"  | Automatically generate shader debug info on capture.
         r_skip_precache_validation_check                  "true"  // default: "false" | I believe this checks to see if things are properly cached in a debug context, which we shouldn't need
         r_strip_invisible_during_sceneobject_update       "1"     // default: "false" | idk ngl
@@ -1108,21 +1119,21 @@ GameInfo
         r_grass_start_fade "0" // default: "0"   | When to cull grass when it's close I think
 
         // ================ Creep AI ================
-        cl_simulate_dormant_entities "false" // default: "true" | Based on the name I would imagine it does what it says.
+        cl_simulate_dormant_entities "0" // default: "true" | Based on the name I would imagine it does what it says.
 
         // ================ Audio ================
-        audio_enable_spawn_mask_mix_layer        "false" // default: "true"  | Disabling these should help with performance, Yay!
-        audio_enable_vmix_mastering              "false" // default: "true"  | Whether the engine uses vmix to master the audio, might be a dev command
+        audio_enable_spawn_mask_mix_layer        "0" // default: "true"  | Disabling these should help with performance, Yay!
+        audio_enable_vmix_mastering              "0" // default: "true"  | Whether the engine uses vmix to master the audio, might be a dev command
         audio_viewing_damage_decay_time          "0"     // default: "-1"
         audio_viewing_damage_hold_time           "0"     // default: "3"
-        snd_boxverb_simd                         "true"  // default: "true"  | Having this be enabled should improve cpu processing of audio by a very wide margin. (THANK YOU LAUND FOR TELLING ME)
-        snd_diffusor_simd                        "true"  // default: "false" | I would assume the same is true for below.
-        snd_enable_subgraph_corenull_passthrough "false" // default: "true"  | Disabling these should help with performance, Yay!
-        snd_mixahead                             "0.01"  // default: "0.001" | Adds some latency that shouldn't be percivable to save cpu
+        snd_boxverb_simd                         "1"  // default: "true"  | Having this be enabled should improve cpu processing of audio by a very wide margin. (THANK YOU LAUND FOR TELLING ME)
+        snd_diffusor_simd                        "1"  // default: "false" | I would assume the same is true for below.
+        snd_enable_subgraph_corenull_passthrough "0" // default: "true"  | Disabling these should help with performance, Yay!
+        snd_mixahead                             "0.02"  // default: "0.001" |[remi] Adds some latency that shouldn't be percivable to save cpu
         snd_soundmixer_version                   "2"     // default: "2"
-        snd_steamaudio_num_threads               "4"     // default: "4"     | Audio thread count
+        snd_steamaudio_num_threads               "2"     // default: "4"     | [remi]Audio thread count
         snd_steamaudio_reverb_order_rendering    "0"     // default: "0"     | The amount of directional detail in the rendered audio by Steam Audio.
-        snd_ui_positional                        "false" // default: "true"  | Disables positional audio to save cpu
+        snd_ui_positional                        "0" // default: "true"  | Disables positional audio to save cpu
 
         // ================ Csm Shadows. ================
         // According to jasper these shouldn't do anything, but I'm keeping them because they seemed to provide a performance increase with them disabled
@@ -1307,7 +1318,7 @@ GameInfo
         r_ssao_blur                          "false" // default: "true"
         r_texture_budget_dynamic             "1"     // default: ""
         r_texture_lod_scale                  "8"     // default: "1" | Scale factor for requested texture size (texture streaming)
-        r_texture_nonstreaming_load          "1"     // default: ""
+        r_texture_nonstreaming_load          "0"     // default: ""
         r_texture_pool_reduce_rate           "512"   // default: ""
         r_texture_pool_size                  "256"   // default: ""
         r_texture_stream_max_resolution      "128"   // default: ""
@@ -1459,7 +1470,7 @@ GameInfo
         disable_source_soundscape_trace "1"
 
 
-        fps_max    "400"
+        fps_max    "0"
         fps_max_ui "120"
 
         in_button_double_press_window "0.3"
