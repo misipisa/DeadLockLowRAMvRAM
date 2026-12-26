@@ -140,8 +140,8 @@ it is shortened to `…\Deadlock`.
    immediately.
 6. **Add mods manually** (if you don't use DMM):
    - unpack the mod archive (`.zip` / `.7z` / `.rar`) and find the `*.vpk` file inside
-     (usually `pakNN_dir.vpk` or `*_dir.vpk`; `low_uiraw_dir.7z`
-     contains `low_uiraw_dir.vpk`);
+     (usually `pakNN_dir.vpk` or `*_dir.vpk`; `remicustom_dir.7z`
+     contains `remicustom_dir.vpk`);
    - copy the VPK into `…\Deadlock\game\citadel\addons\` (create the folder if
      it doesn't exist) — only into the root, no subfolders;
    - rename the file to `pakNN_dir.vpk`, where `NN` is a free number from `01`
