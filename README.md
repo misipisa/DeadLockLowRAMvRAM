@@ -43,7 +43,6 @@ configuration.
 
 | File | Where to put it | Why |
 |---|---|---|
-| [`autoexec.cfg`](autoexec.cfg) | `game\citadel\cfg\autoexec.cfg` | 94 cvars in 9 sections: memory, textures, lighting, particles, UI, sound. |
 | [`gameinfo.gi`](gameinfo.gi) | `game\citadel\gameinfo.gi` | Sqooky Maxfps config with my edits; already includes the path to `addons`. |
 | [`My texture mod`](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0) | VPK в `game\citadel\addons\` | Compressed UI and textures: less disk space and faster menu loading. More information can be found in the release notes. |
 
@@ -58,7 +57,7 @@ Paste the whole line into **Steam → Deadlock → Properties → General → La
 Options**:
 
 ```text
--dx11 -nojoy -high +exec autoexec.cfg -particles 1 -softparticlesdefaultoff -particle_disable_diffuse
+-dx11 -nojoy -high -particles 1 -softparticlesdefaultoff -particle_disable_diffuse
 ```
 
 | Option | What it does |
@@ -66,7 +65,6 @@ Options**:
 | `-dx11` | Launches the game on DX11. Vulkan in Deadlock eats more RAM/VRAM and after 40+ minutes shows a strange memory overuse. |
 | `-nojoy` | Disables gamepad and joystick support. |
 | `-high` | Gives the game process high priority in Windows. |
-| `+exec autoexec.cfg` | Executes `autoexec.cfg` at game startup. |
 | `-particles 1` | Reduces particle detail and count. |
 | `-softparticlesdefaultoff` | Disables soft particles by default. |
 | `-particle_disable_diffuse` | Disables diffuse particle lighting. |
@@ -114,11 +112,9 @@ The links are current at the time of writing. All mods are installed into
 
    
 ### My files
-- **[`autoexec.cfg`](autoexec.cfg)** — all parameters and their differences from the common
-  configs are described in the comments inside.
 - **[`gameinfo.gi`](gameinfo.gi)** — Sqooky Maxfps base, all changes
   are listed above and in the comments inside.
-
+  **`remiscale_dir` and `remiscale512_dir` - texture mods, all about in release.
 ## Windows preparation
 
 - **Page file:** manually set **25–30 GB** on an SSD (or leave
@@ -142,12 +138,8 @@ it is shortened to `…\Deadlock`.
    `…\Deadlock\game\citadel`.
 2. **Make backups (optional)** next to the originals:
    - `gameinfo.gi` → `gameinfo.gi.bak`;
-   - `cfg\autoexec.cfg` → `autoexec.cfg.bak` (if the file already exists);
 3. **Set the launch options** from the
    [Launch options](#launch-options) section in Deadlock's properties in Steam.
-4. **Install `autoexec.cfg`:** copy the file from the repository into
-   `…\Deadlock\game\citadel\cfg\autoexec.cfg`, replacing the existing one. If the `cfg` folder doesn't exist,
-   create it;
 5. **Install `gameinfo.gi`:** copy the file from the repository into
    `…\Deadlock\game\citadel\gameinfo.gi`, replacing the existing one. It already contains the line
    `Game "citadel/addons"` in `SearchPaths`, so the `addons` folder is read
@@ -170,9 +162,9 @@ On Windows it can be installed with the command `winget install --id=Stormix.Dea
 
 1. Launch DMM and let it find the Deadlock folder (it usually detects it itself;
    the path can be corrected in **Settings → Game**).
-2. Before replacing `autoexec.cfg` and `gameinfo.gi` from this repository, close
+2. Before replacing `gameinfo.gi` from this repository, close
    both the game and DMM. After DMM's first launch, check that your files are in
-   place: the manager can rewrite `gameinfo.gi` and autoexec by itself.
+   place: the manager can rewrite `gameinfo.gi` by itself.
 3. Open **Mods Library → Add Local Mod** (or the add-mods page).
    or/and Drag the downloaded mod file to DMM into the upload area: `.vpk`,
    or directly `.7z`, for example `low_uiraw_dir.7z` or archives from GameBanana.
