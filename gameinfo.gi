@@ -1091,7 +1091,7 @@ GameInfo
         csm_viewmodel_nearz                               "512"   //
         debug_draw_enable                                 "true"  // default: "true"
         default_fov                                       "0"     //
-        engine_max_ticks_to_simulate                      "2"     // default: "-1"    | Max number of ticks to simulate per frame, after which simulation will start to slow down compared to real time.
+        //engine_max_ticks_to_simulate                      "2"     // default: "-1"    | Max number of ticks to simulate per frame, after which simulation will start to slow down compared to real time.
         r_async_compute_fog                               "true"  // default: "false" | Just whether to asyncroniously render fog
         r_citadel_depth_prepass_dynamic_objects           "false" // default: "true"  | Should be not prepassing entities that move
         r_citadel_glow_health_bar_debug                   "false" // default: "true"  | This seems to be a command controlling the rendering of a debug tool. Seeing as its inclusion doesn't benefit us I have disabled it
@@ -1119,7 +1119,7 @@ GameInfo
         r_grass_start_fade "0" // default: "0"   | When to cull grass when it's close I think
 
         // ================ Creep AI ================
-        cl_simulate_dormant_entities "0" // default: "true" | Based on the name I would imagine it does what it says.
+        //cl_simulate_dormant_entities "0" // default: "true" | Based on the name I would imagine it does what it says.
 
         // ================ Audio ================
         audio_enable_spawn_mask_mix_layer        "0" // default: "true"  | Disabling these should help with performance, Yay!
