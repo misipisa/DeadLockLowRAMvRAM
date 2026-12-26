@@ -160,7 +160,7 @@ On Windows it can be installed with the command `winget install --id=Stormix.Dea
    both the game and DMM. After DMM's first launch, check that your files are in
    place: the manager can rewrite `gameinfo.gi` and autoexec by itself.
 3. Open **Mods Library → Add Local Mod** (or the add-mods page).
-   Drag the downloaded mod file into the upload area: `.vpk`,
+   or/and Drag the downloaded mod file to DMM into the upload area: `.vpk`,
    or directly `.7z`, for example `low_uiraw_dir.7z` or archives from GameBanana.
 4. Enter a name (the rest is optional), add the mod to the library and
    enable its file in the mod list.
