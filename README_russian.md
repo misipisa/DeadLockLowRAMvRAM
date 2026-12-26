@@ -37,7 +37,6 @@
 
 | Файл | Куда поместить | Для чего |
 |---|---|---|
-| [`autoexec.cfg`](autoexec.cfg) | `game\citadel\cfg\autoexec.cfg` | 94 cvar в 9 разделах: память, текстуры, освещение, частицы, интерфейс, звук. |
 | [`gameinfo.gi`](gameinfo.gi) | `game\citadel\gameinfo.gi` | Конфигурация Sqooky Maxfps с моими изменениями; путь к `addons` уже добавлен. |
 | [`My texture mod`](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0) | VPK в `game\citadel\addons\` | Сжатые текстуры интерфейса и другие текстуры: меньше места на диске и более быстрая загрузка меню. Подробнее — в примечаниях к релизу. |
 
@@ -51,7 +50,7 @@
 Вставьте всю строку в **Steam → Deadlock → Свойства → Общие → Параметры запуска**:
 
 ```text
--dx11 -nojoy -high +exec autoexec.cfg -particles 1 -softparticlesdefaultoff -particle_disable_diffuse
+-dx11 -nojoy -high -particles 1 -softparticlesdefaultoff -particle_disable_diffuse
 ```
 
 | Параметр | Что делает |
@@ -59,7 +58,6 @@
 | `-dx11` | Запускает игру через DX11. Vulkan в Deadlock потребляет больше RAM/VRAM, а через 40+ минут начинает странным образом чрезмерно расходовать память. |
 | `-nojoy` | Отключает поддержку геймпадов и джойстиков. |
 | `-high` | Устанавливает высокий приоритет процесса игры в Windows. |
-| `+exec autoexec.cfg` | Выполняет `autoexec.cfg` при запуске игры. |
 | `-particles 1` | Снижает детализацию и количество частиц. |
 | `-softparticlesdefaultoff` | По умолчанию отключает мягкие частицы. |
 | `-particle_disable_diffuse` | Отключает рассеянное освещение частиц. |
@@ -105,10 +103,9 @@
    детализацию LOD моделей патронов(архимать и ama hidden king ye ye).
 
 ### Мои файлы
-- **[`autoexec.cfg`](autoexec.cfg)** — все параметры и их отличия от распространённых
-  конфигураций описаны в комментариях внутри файла.
 - **[`gameinfo.gi`](gameinfo.gi)** — основа Sqooky Maxfps; все изменения
   перечислены выше и описаны в комментариях внутри файла.
+- **`remiscale_dir.vkp` и `remiscale512_dir.vkp` - моды для сжатия текстур.
 
 ## Подготовка Windows
 
