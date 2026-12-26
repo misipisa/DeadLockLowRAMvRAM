@@ -10,8 +10,8 @@ below this threshold there is nowhere left to shrink the
 configuration.
 
 - **Tested on:** 
-Ryzen 5 3500U, Vega 8, 8 GB RAM, NVMe SSD, 612p–720p.
-Ryzen 5 5600H, GTX 1650, 16 GB RAM, NVMe SSD, 1440p.
+  Ryzen 5 3500U, Vega 8, 8 GB RAM, NVMe SSD, 612p–720p.
+  Ryzen 5 5600H, GTX 1650, 16 GB RAM, NVMe SSD, 1440p.
 
 - **Files that were modified:** [OptimizationLock Maxfps Ver.2.1](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock)
   by Sqooky. All of my changes can be found by searching for `remi` directly in
