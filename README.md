@@ -9,15 +9,20 @@ video memory. The reference point is systems around **8 GB RAM + 1–2 GB VRAM**
 below this threshold there is nowhere left to shrink the
 configuration.
 
-- **Tested on:** Ryzen 5 3500U, Vega 8, 8 GB RAM, NVMe SSD, 612p–720p.
+- **Tested on:** 
+Ryzen 5 3500U, Vega 8, 8 GB RAM, NVMe SSD, 612p–720p.
+Ryzen 5 5600H, GTX 1650, 16 GB RAM, NVMe SSD, 1440p.
+
 - **Files that were modified:** [OptimizationLock Maxfps Ver.2.1](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock)
   by Sqooky. All of my changes can be found by searching for `remi` directly in
   the files; the original structure is preserved.
+- **Files that went further than I did:** [VTexDown(clamp64)](https://gamebanana.com/mods/763586) by laund.
 
 > [!WARNING]
 > **Never add `-preload`.** On 8 GB RAM it eats up the remaining memory
 > and only kills performance; it can only be useful with a large
 > amount of RAM/VRAM (it may remove some stutters).
+
 - **Do not use memory cleaners and other "super fps booster apps"** like Mem Reduct. They don't clean
   memory, but throw data the game needs out of fast RAM into the page file —
   hence stutters and drops(recommended for all PC setups).
@@ -187,7 +192,14 @@ My Discord is remisya — if you want to correct me or add something, maybe you'
 ## Credits
 
 - **[Sqooky](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock)** —
-  for OptimizationLock Maxfps, the configs and the texture downscaler, which became the basis of
-  `gameinfo.gi`.
-- To the authors of the GameBanana mods: [laund texture mods created by laund in sqooky discord](https://share.yadamiel.com/dl_unreleased_downscale_l9as829a0/), [Clutter Be Gone](https://gamebanana.com/mods/722853), [No Snow/No Snow Particles](https://gamebanana.com/mods/754408), [Highfps Souls Outline](https://gamebanana.com/mods/750917), [Ultra
-  Competitive Clean Map](https://gamebanana.com/mods/730134), [Borderless Fullscreen](https://gamebanana.com/mods/727733) and [Low LOD FPS Patrons pack](https://gamebanana.com/mods/754647).
+  for OptimizationLock Maxfps, the configs and the texture downscaler,
+  which became the basis of `gameinfo.gi`.
+- **[laund](https://gamebanana.com/members/5929122)** — the authors of this mods:
+  [Clutter Be Gone](https://gamebanana.com/mods/722853),
+  [Highfps Souls Outline](https://gamebanana.com/mods/750917),
+  [VTexDown(clamp64)](https://gamebanana.com/mods/763586)
+- To the authors of the GameBanana mods:
+  [No Snow/No Snow Particles](https://gamebanana.com/mods/754408),
+  [Ultra Competitive Clean Map](https://gamebanana.com/mods/730134),
+  [Borderless Fullscreen](https://gamebanana.com/mods/727733),
+  [Low LOD FPS Patrons pack](https://gamebanana.com/mods/754647).
