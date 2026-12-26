@@ -102,7 +102,7 @@
 7. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — вікно без рамок;
    корисно, якщо ви встановлюєте роздільну здатність нижчу за рідну роздільну здатність монітора.
 8. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — зменшує
-   деталізацію LOD моделей боєприпасів (ama hidden king ye ye).
+   деталізацію LOD моделей патронів (архімати та ama hidden king ye ye).
 
 ### Мої файли
 - **[`autoexec.cfg`](autoexec.cfg)** — усі параметри та їхні відмінності від поширених
