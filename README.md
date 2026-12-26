@@ -126,6 +126,7 @@ The links are current at the time of writing. All mods are installed into
 - **Defender (highly recommended):** add the Deadlock folder and
   `%LOCALAPPDATA%\Deadlock` to exclusions — there will be fewer micro-stutters when
   loading textures, or remove/disable it completely via the program above.
+- **[NoSteamWebHelper](https://github.com/Aegisir/NoSteamWebHelper):** Depending on the situation, it may free up about another 300 MB ram.
 
 ## Manual installation
 
