@@ -1,6 +1,6 @@
 #     DeadLockLowRAMvRAM
 
-<img width="368" height="472" alt="rrrr" src="https://github.com/user-attachments/assets/9def43a9-0ef9-4a85-b235-eb93b6ac3d6e" />
+<img width="432" height="472" alt="изображение" src="https://github.com/user-attachments/assets/486eedee-44dd-4a99-834b-81f7644ec79d" />
 
 По сути, это руководство по ещё более агрессивной оптимизации потребления RAM и VRAM.
 Набор настроек для запуска **Deadlock** на компьютерах с очень небольшим объёмом RAM и
