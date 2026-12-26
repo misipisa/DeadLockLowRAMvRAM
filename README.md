@@ -75,11 +75,14 @@ The links are current at the time of writing. All mods are installed into
 	//I provide download links right away; via DeadLockModManager copy the names, at the very bottom you can find links to the authors' pages.
 
 1. **[My texture mod](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/download/mod_1.0/remicustom_dir.7z)**
-   — repacks the game's textures ,most impact only by repacking UI files. 
-	//First and foremost, it is heavily inspired by a modification by sqooky;
-	//at the same time, it was developed alongside a mod by laund,
-	//which went much further in terms of texture compression,
-	//after discussions with him, I modified my mod.
+   — repacks the game's textures; most impact only from repacking UI files.
+   ```text
+   // First and foremost, it is heavily inspired by a modification by sqooky;
+   // at the same time, it was developed alongside a mod by laund,
+   // which went much further in terms of texture compression;
+   // after discussions with him, I modified my mod.
+   ```
+   
 2. **[Clutter Be Gone](https://gamebanana.com/mods/722853)** — removes unnecessary particles.
    I recommend three submods with the least impact on gameplay and that don't kill the clarity of the game:
    - [screenspace_city_73612.zip](https://gamebanana.com/dl/1926623)
