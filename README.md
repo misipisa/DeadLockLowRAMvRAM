@@ -174,7 +174,7 @@ On Windows it can be installed with the command `winget install --id=Stormix.Dea
 	//For some settings that I checked, I will indicate the fps loss in % relative to what I measured
 	
    - **In game:** 
-1. Screen resolution - if you have the same setup of ryzen 3500u, set a 1280×720 window and,
+1. Screen resolution - if you have the same setup like a ryzen 3500u, set a 1280×720 window and,
    using the mod, choose exclusive in a borderless window,
    render scale 85–100%; I still recommend 100% — if your native resolution is 1080p,
    there will be a 1.5x reduction in pixels, which looks much sharper.
