@@ -804,7 +804,7 @@ GameInfo
         r_dashboard_render_quality             "0"      // [remi added] cheaper shop/dashboard UI (original later sets "1" uncommented — duplicate key; last definition likely wins, so "0" may be inert until that line is commented out)
 		r_texture_eager_eviction "1"                //[remi new] more aggressively evict unused textures
 		mat_vsync "0"                       // off (also in video.txt) 
-		
+		r_texture_eager_eviction "1" // very experemental ,but can help
 	
 		
 		
