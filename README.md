@@ -24,7 +24,7 @@ configuration.
 > [!WARNING]
 > **Do not use memory cleaners and other "super fps booster apps"** like Mem Reduct. They don't clean
 > memory, but throw data the game needs out of fast RAM into the page file —
-> hence stutters and drops(recommended for all PC setups).
+> more stutters and drops(recommended for all PC setups).
 
 ## Contents
 
