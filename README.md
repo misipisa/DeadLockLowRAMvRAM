@@ -36,6 +36,7 @@ configuration.
 - [Installing mods via Deadlock Mod Manager](#installing-mods-via-deadlock-mod-manager)
 - [In-game settings](#in-game-settings)
 - [Additional links](#additional-links)
+- [Intel enjoyers](#intel_enjoyers)
 - [Credits](#credits)
 
 ## Repository contents
@@ -74,23 +75,17 @@ The links are current at the time of writing. All mods are installed into
 `game\citadel\addons\` — manually or via Deadlock Mod Manager.
 
 ### Base mods
-	//I provide download links right away; via DeadLockModManager copy the names, at the very bottom you can find links to the authors' pages.
+	//I provide download links right away; via DeadLockModManager copy the names,
+	//at the very bottom you can find links to the authors' pages.
 
-1. **[My texture mod](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0)**
-   — repacks the game's textures; most impact only from repacking UI files. 
+1. **[Laund_ Texture mod](https://gamebanana.com/dl/1959684)**
+   — repacks the game's textures; most impact only from repacking UI files.
+   (I don’t recommend clamp_64_adaptive, because the image just turns into a mess,
+   and there’s absolutely no difference in performance.)
 > [!WARNING]
-> **In release you can find 2 files remiscale_dir.7z and remiscale512_dir.7z,
-> you can try them out to see which one you prefer in performance,
-> remiscale_dir.7z wins like a ~200MB ram and little bit vram,
-> but i add remiscale512_dir.7z if the low-quality textures are just too awful.
-> Also, if you want better character models -
-> Try to change r_texture_stream_mip_bias to "2" from "3" in `gameinfo.gi`.**
-   ```text
-    First and foremost, it is heavily inspired by a modification by sqooky;
-    at the same time, it was developed alongside a mod by laund,
-    which went much further in terms of texture compression;
-    after discussions with him, I modified my mod.
-   ```
+> ENABLE ONLY ONE MOD or just the laund_, or mine.
+> **In [releases](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0) [My texture mod](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0)** you can find files 'remiscale_dir.7z' and 'remiscale512_dir.7z',
+> it’s My texture mod with better ui textures and non touched hero textures. 
    
 2. **[Clutter Be Gone](https://gamebanana.com/mods/722853)** — removes unnecessary particles.
    I recommend three submods with the least impact on gameplay and that don't kill the clarity of the game:
