@@ -11,7 +11,6 @@ configuration.
 
 **Read this in other languages:** 
 · [**English**](README.md)
-· [**Українська**](README_ukrainian.md)
 · [**Русский**](README_russian.md) 
 
 - **Tested on:** 
