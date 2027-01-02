@@ -80,7 +80,7 @@ The links are current at the time of writing. All mods are installed into
 
 1. **[Laund_ Texture mod](https://gamebanana.com/dl/1959684)**
    — repacks the game's textures; most impact only from repacking UI files.
-   (Direct link leads to download clamp_128.
+   (Direct link leads to download clamp_256.
    I don’t recommend clamp_64,, because the image just turns into a mess,
    and there’s absolutely no difference in performance, if you have low texture quality settings.)
 	<details>
