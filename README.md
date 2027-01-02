@@ -84,12 +84,12 @@ The links are current at the time of writing. All mods are installed into
    I don’t recommend clamp_64,, because the image just turns into a mess,
    and there’s absolutely no difference in performance, if you have low texture quality settings.)
 	<details>
-<summary>My texture mod: remiscale_dir.7z / remiscale512_dir.7z (click to expand)</summary>
+	<summary>My texture mod: remiscale_dir.7z / remiscale512_dir.7z (click to expand)</summary>
 
-In [releases](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0) you can find files `remiscale_dir.7z` and `remiscale512_dir.7z`.
-It’s my texture mod with (in both variants) better UI textures and untouched hero textures (can help save your eyes if you have 16 GB RAM).
+	In [releases](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0) you can find files `remiscale_dir.7z` and `remiscale512_dir.7z`.
+	It’s my texture mod with (in both variants) better UI textures and untouched hero textures (can help save your eyes if you have 16 GB RAM).
 
-</details>
+	</details>
 > [!WARNING]
 > ENABLE ONLY ONE MOD or just the laund_, or mine.
 
