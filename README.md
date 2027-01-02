@@ -99,17 +99,15 @@ The links are current at the time of writing. All mods are installed into
    - [clean_door_a0c41.zip](https://gamebanana.com/dl/1926629)
 3. **[No Snow/No Snow Particles](https://gamebanana.com/dl/1928967)**
    — delete snow from the current event(very huge fps buff)
-4. **[Ultra Competitive Clean Map](https://gamebanana.com/dl/1856987)**
-   — cleans the map.
-5. **[Audio fix](https://github.com/misipisa/DeadLockLowRAMvRAM/raw/refs/heads/main/pak52_dir.vpk)** 
+4. **[Audio fix](https://github.com/misipisa/DeadLockLowRAMvRAM/raw/refs/heads/main/pak52_dir.vpk)** 
    — It changes the underlying calculation for the game's audio refresh rate, resulting in a very good FPS boost.
    Steal the stolen, it’s cumlock addons, i don’t recommend use any files from complock except audio fix.
-7. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — lightened
+5. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — lightened
    souls outlines. Starts helping only once you've already squeezed out 60+ FPS; below
    60 frames the mod is useless.
-8. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — a borderless
+6. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — a borderless
    window; useful when you set a resolution below the monitor's native resolution.
-9. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — reduces
+7. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — reduces
    the LOD detail of ammo models (ama hidden king ye ye).
 
    
