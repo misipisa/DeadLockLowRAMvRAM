@@ -84,13 +84,11 @@ The links are current at the time of writing. All mods are installed into
    I don’t recommend clamp_64,, because the image just turns into a mess,
    and there’s absolutely no difference in performance, if you have low texture quality settings.)
 	```text
-	In [releases](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0) [My texture mod(direct link)](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/download/mod_1.0/remiscale_dir.7z) you can find files 'remiscale_dir.7z' and 'remiscale512_dir.7z',
+	In github releases you can find My texture mod files 'remiscale_dir.7z' and 'remiscale512_dir.7z',
 	It’s My texture mod with (in both variants) better ui textures and non touched hero textures (can help save your eyes if you have 16 gb ram).
 	```
 > [!WARNING]
 > ENABLE ONLY ONE MOD or just the laund_, or mine.
-
-
 
 2. **[Clutter Be Gone](https://gamebanana.com/mods/722853)** — removes unnecessary particles.
    I recommend three submods with the least impact on gameplay and that don't kill the clarity of the game:
