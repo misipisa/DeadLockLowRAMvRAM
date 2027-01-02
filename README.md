@@ -35,7 +35,7 @@ configuration.
 - [Manual installation](#manual-installation)
 - [Installing mods via Deadlock Mod Manager](#installing-mods-via-deadlock-mod-manager)
 - [In-game settings](#in-game-settings)
-- [Intel enjoyers](#intel_enjoyers)
+- [Intel enjoyers](#intel-enjoyers)
 - [Additional links](#additional-links)
 - [Credits](#credits)
 
@@ -194,6 +194,7 @@ On Windows it can be installed with the command `winget install --id=Stormix.Dea
    but if not, manually set all settings to minimum and copy the config into the game again.
 
 ## Intel enjoyers
+
 `https://www.youtube.com/watch?v=iB9bKl8ptj4` just check it.
 
 ## Additional links
