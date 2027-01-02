@@ -21,10 +21,10 @@ configuration.
   by Sqooky. All of my changes can be found by searching for `remi` directly in
   the files; the original structure is preserved.
 - **Files compressed even further than mine:** [VTexDown(clamp64)](https://gamebanana.com/mods/763586) by laund.
-
-- **Do not use memory cleaners and other "super fps booster apps"** like Mem Reduct. They don't clean
-  memory, but throw data the game needs out of fast RAM into the page file —
-  hence stutters and drops(recommended for all PC setups).
+> [!WARNING]
+> **Do not use memory cleaners and other "super fps booster apps"** like Mem Reduct. They don't clean
+> memory, but throw data the game needs out of fast RAM into the page file —
+> hence stutters and drops(recommended for all PC setups).
 
 ## Contents
 
