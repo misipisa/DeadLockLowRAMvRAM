@@ -196,6 +196,7 @@ On Windows it can be installed with the command `winget install --id=Stormix.Dea
 ## Intel enjoyers
 
 `https://www.youtube.com/watch?v=iB9bKl8ptj4` just check it.
+By default, integrated graphics processors(iGPU) from Intel set a very small vram.
 
 ## Additional links
 
