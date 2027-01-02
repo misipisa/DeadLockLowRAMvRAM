@@ -35,8 +35,8 @@ configuration.
 - [Manual installation](#manual-installation)
 - [Installing mods via Deadlock Mod Manager](#installing-mods-via-deadlock-mod-manager)
 - [In-game settings](#in-game-settings)
-- [Additional links](#additional-links)
 - [Intel enjoyers](#intel_enjoyers)
+- [Additional links](#additional-links)
 - [Credits](#credits)
 
 ## Repository contents
@@ -80,13 +80,14 @@ The links are current at the time of writing. All mods are installed into
 
 1. **[Laund_ Texture mod](https://gamebanana.com/dl/1959684)**
    — repacks the game's textures; most impact only from repacking UI files.
-   (I don’t recommend clamp_64_adaptive, because the image just turns into a mess,
+   (Direct link leads to download clamp_128.
+   I don’t recommend clamp_64,, because the image just turns into a mess,
    and there’s absolutely no difference in performance.)
 > [!WARNING]
 > ENABLE ONLY ONE MOD or just the laund_, or mine.
-> **In [releases](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0) [My texture mod](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0)** you can find files 'remiscale_dir.7z' and 'remiscale512_dir.7z',
-> it’s My texture mod with better ui textures and non touched hero textures. 
-   
+> **In [releases](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/tag/mod_1.0) [My texture mod(direct link)](https://github.com/misipisa/DeadLockLowRAMvRAM/releases/download/mod_1.0/remiscale_dir.7z)** you can find files 'remiscale_dir.7z' and 'remiscale512_dir.7z',
+> it’s My texture mod with (in both variants) better ui textures and non touched hero textures (can help save your eyes if you have 16 gb ram).
+
 2. **[Clutter Be Gone](https://gamebanana.com/mods/722853)** — removes unnecessary particles.
    I recommend three submods with the least impact on gameplay and that don't kill the clarity of the game:
    - [screenspace_city_73612.zip](https://gamebanana.com/dl/1926623)
@@ -98,12 +99,13 @@ The links are current at the time of writing. All mods are installed into
    — cleans the map.
 5. **[Audio fix](https://github.com/misipisa/DeadLockLowRAMvRAM/raw/refs/heads/main/pak52_dir.vpk)** 
    — It changes the underlying calculation for the game's audio refresh rate, resulting in a very good FPS boost.
-6. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — lightened
+   Steal the stolen, it’s cumlock addons, i don’t recommend use any files from complock except audio fix.
+7. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — lightened
    souls outlines. Starts helping only once you've already squeezed out 60+ FPS; below
    60 frames the mod is useless.
-7. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — a borderless
+8. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — a borderless
    window; useful when you set a resolution below the monitor's native resolution.
-8. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — reduces
+9. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — reduces
    the LOD detail of ammo models (ama hidden king ye ye).
 
    
@@ -203,9 +205,12 @@ My Discord is `remisya` — if you want to correct me or add something, maybe yo
 - **[laund](https://gamebanana.com/members/5929122)** — the authors of this mods:
   [Clutter Be Gone](https://gamebanana.com/mods/722853),
   [Highfps Souls Outline](https://gamebanana.com/mods/750917),
-  [VTexDown(clamp64)](https://gamebanana.com/mods/763586)
+  [VTexDown](https://gamebanana.com/mods/763586)
 - To the authors of the GameBanana mods:
   [No Snow/No Snow Particles](https://gamebanana.com/mods/754408),
   [Ultra Competitive Clean Map](https://gamebanana.com/mods/730134),
   [Borderless Fullscreen](https://gamebanana.com/mods/727733),
   [Low LOD FPS Patrons pack](https://gamebanana.com/mods/754647).
+```text
+the theoretical author of the original Audio fix mod - HoppCX
+```
