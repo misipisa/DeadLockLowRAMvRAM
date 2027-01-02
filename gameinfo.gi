@@ -804,7 +804,7 @@ GameInfo
         r_dashboard_render_quality             "0"      // [remi added] cheaper shop/dashboard UI (original later sets "1" uncommented — duplicate key; last definition likely wins, so "0" may be inert until that line is commented out)
 		r_texture_eager_eviction "1"                //[remi new] more aggressively evict unused textures
 		mat_vsync "0"                       // off (also in video.txt) 
-		r_texture_eager_eviction "1" // very experemental ,but can help
+		
 	
 		
 		
@@ -909,7 +909,7 @@ GameInfo
         // --- 8. Texture Quality ---
         r_texture_budget_threshold     "0.5" // default: "0.8" | [remi]the pool shrinks sooner (0.7 = sqooky default; can be set back to 0.7)
         r_texture_budget_update_period "0.5" // default: "0.1" | Time (in seconds) between updating texture memory budget.
-        r_texture_stream_mip_bias      "3"   // default: "1"   | Worth adjusting, practically how good your textures will look. If sinners lights are not closing properly lower the value
+        r_texture_stream_mip_bias      "2"   // default: "1"   | [remi]Worth adjusting, practically how good your textures will look. If sinners lights are not closing properly lower the value
       
 
         // ================ IMPORTANT ================
