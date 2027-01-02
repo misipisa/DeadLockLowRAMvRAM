@@ -177,7 +177,7 @@ On Windows it can be installed with the command `winget install --id=Stormix.Dea
 > **5. DON'T FORGET TO ENABLE THE MODIFICATIONS in the manager!!!**
 
 > [!WARNING]
-> **6. Enable Ultra Competitive Clean Map after texture mod.
+> **6. Enable Ultra Competitive Clean Map after texture mod.**
 
 > [!WARNING]
 > **7. HIGH RECOMMENDATION START DEADLOCK FROM STEAM OR DESKTOP ICON AFTER INSTALLATION AND CLOSE DMM ALWAYS**
