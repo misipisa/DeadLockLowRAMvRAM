@@ -17,7 +17,7 @@ configuration.
   Ryzen 5 3500U, Vega 8, 8 GB RAM, NVMe SSD, 612p–720p.
   Ryzen 5 5600H, GTX 1650, 16 GB RAM, NVMe SSD, 1440p.
 
-- **Files that were modified:** [OptimizationLock Maxfps Ver.2.1](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock)
+- **Files that were modified:** [OptimizationLock Maxfps Ver.2.2](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock)
   by Sqooky. All of my changes can be found by searching for `remi` directly in
   the files; the original structure is preserved.
 - **Files compressed even further than mine:** [VTexDown(clamp64)](https://gamebanana.com/mods/763586) by laund.
