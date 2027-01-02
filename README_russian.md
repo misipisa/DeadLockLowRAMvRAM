@@ -101,12 +101,14 @@
    - [screenspace_city_73612.zip](https://gamebanana.com/dl/1926623)
    - [walker_a09d8.zip](https://gamebanana.com/dl/1926630)
    - [clean_door_a0c41.zip](https://gamebanana.com/dl/1926629)
-3. **[No Snow/No Snow Particles](https://gamebanana.com/dl/1928967)** — удаляет снег из текущего события (очень большой прирост FPS).
-4. **[Audio fix](https://github.com/misipisa/DeadLockLowRAMvRAM/raw/refs/heads/main/pak52_dir.vpk)** — меняет базовый расчёт частоты обновления звука в игре, что даёт очень хороший прирост FPS.
+3. **[Ultra Competitive Clean Map & FPS Boost](https://gamebanana.com/dl/1856987)**
+   — чистит карту.
+4. **[No Snow/No Snow Particles](https://gamebanana.com/dl/1928967)** — удаляет снег из текущего события (очень большой прирост FPS).
+5. **[Audio fix](https://github.com/misipisa/DeadLockLowRAMvRAM/raw/refs/heads/main/pak52_dir.vpk)** — меняет базовый расчёт частоты обновления звука в игре, что даёт очень хороший прирост FPS.
    «Украл украденное» — это аддоны cumlock; не рекомендую использовать какие-либо файлы из complock, кроме audio fix.
-5. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — облегчает контуры душ. Начинает помогать, только когда у вас уже есть 60+ FPS; ниже 60 кадров мод бесполезен.
-6. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — безрамочное окно; полезно, если вы устанавливаете разрешение ниже родного разрешения монитора.
-7. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — снижает детализацию LOD моделей предводителей (архимать и ama hidden king ye ye).
+6. **[Highfps Souls Outline](https://gamebanana.com/dl/1919075)** — облегчает контуры душ. Начинает помогать, только когда у вас уже есть 60+ FPS; ниже 60 кадров мод бесполезен.
+7. **[Borderless Fullscreen Mod](https://gamebanana.com/dl/1848431)** — безрамочное окно; полезно, если вы устанавливаете разрешение ниже родного разрешения монитора.
+8. **[Low LOD FPS Patrons pack](https://gamebanana.com/dl/1929671)** — снижает детализацию LOD моделей предводителей (архимать и ama hidden king ye ye).
 
 ### Мои файлы
 
